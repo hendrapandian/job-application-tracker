@@ -109,10 +109,6 @@ The app should now be running at `http://localhost:3000` with the API on `http:/
 - Resume/cover letter file attachments per application
 - Kanban-style drag-and-drop status board
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## Author
 
 **Hendra Pandian**
